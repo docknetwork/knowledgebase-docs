@@ -32,17 +32,11 @@ Return a list of all DIDs that your user account controls as fully resolved DID 
 [https://swagger-api.truvera.io/openapi.yaml](https://swagger-api.truvera.io/openapi.yaml)
 {% endopenapi %}
 
-
-
-
-
 ## Return ecosystems that DID participates in <a href="#list-dids-parameters" id="list-dids-parameters"></a>
 
 {% openapi src="https://swagger-api.truvera.io/openapi.yaml" path="/dids/{did}/ecosystems" method="get" %}
 [https://swagger-api.truvera.io/openapi.yaml](https://swagger-api.truvera.io/openapi.yaml)
 {% endopenapi %}
-
-
 
 ## Export DID
 
@@ -52,8 +46,6 @@ Exports the DID document and keys as an encrypted Universal Wallet JSON-LD docum
 [https://swagger-api.truvera.io/openapi.yaml](https://swagger-api.truvera.io/openapi.yaml)
 {% endopenapi %}
 
-
-
 ## Get DID
 
 When a DID is provided in the path, the API will attempt to resolve that DID into a [DID document](https://www.w3.org/TR/did-core/#dfn-did-documents). This document contains the public keys and more information relating to that DID, check [the identity foundation did configuration](https://identity.foundation/.well-known/resources/did-configuration/) document to learn more.
@@ -61,7 +53,7 @@ When a DID is provided in the path, the API will attempt to resolve that DID int
 The API supports resolving many DID methods, some examples are:
 
 * did:cheqd:f48d2ace-4947-4cb7-8550-1cef3d63e651 - resolves through the cheqd blockchain
-* did:key:z6MkjRagNiMu91DduvCvgEsqLZDVzrJzFrwahc4tXLt9DoHd- the public key is embedded in the DID
+* did<span data-gb-custom-inline data-tag="emoji" data-code="1f511">:key:</span>z6MkjRagNiMu91DduvCvgEsqLZDVzrJzFrwahc4tXLt9DoHd- the public key is embedded in the DID
 
 {% openapi src="https://swagger-api.truvera.io/openapi.yaml" path="/dids/{did}" method="get" %}
 [https://swagger-api.truvera.io/openapi.yaml](https://swagger-api.truvera.io/openapi.yaml)
@@ -78,6 +70,3 @@ Deletes a DID and its metadata from the blockchain and our platform. This will a
 {% openapi src="https://swagger-api.truvera.io/openapi.yaml" path="/dids/{did}" method="delete" %}
 [https://swagger-api.truvera.io/openapi.yaml](https://swagger-api.truvera.io/openapi.yaml)
 {% endopenapi %}
-
-
-
